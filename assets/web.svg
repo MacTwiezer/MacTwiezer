@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 256 256" fill="none">
+  <title>yigitaslantas.com</title>
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <g stroke="#C4B5FD" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="128" cy="128" r="76"/>
+    <path d="M52 128h152"/>
+    <path d="M128 52c26 22 38 48 38 76s-12 54-38 76c-26-22-38-48-38-76s12-54 38-76z"/>
+  </g>
+</svg>

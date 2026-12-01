@@ -1,5 +1,5 @@
 <svg viewBox="0 0 800 250" width="800" height="250" xmlns="http://www.w3.org/2000/svg" font-family="Consolas, 'Courier New', monospace">
-  <title>Hakkımda: Yiğit Aslantaş, Software Developer</title>
+  <title>Hakkımda: Yiğit Aslantaş, Yazılım Geliştirme Uzmanı</title>
   <style>
     .hdscan{animation:hdscan 4s linear infinite}@keyframes hdscan{0%{transform:translateY(0)}100%{transform:translateY(228px)}}
     .hddot{animation:hddot 1.2s step-end infinite}@keyframes hddot{50%{opacity:0}}
@@ -18,7 +18,7 @@
     <text x="36" y="95">ROL</text><text x="36" y="130">ODAK</text><text x="36" y="165">PRENSİP</text><text x="36" y="200">DURUM</text>
   </g>
   <g font-size="17" fill="#E6F4FF">
-    <text x="160" y="95">Software Developer</text>
+    <text x="160" y="95">Yazılım Geliştirme Uzmanı</text>
     <text x="160" y="130">Backend · Web · Automation</text>
     <text x="160" y="165">Temiz, okunabilir, sürdürülebilir</text>
     <text x="160" y="200" fill="#22D3EE">Sürekli öğreniyor_</text>

@@ -11,10 +11,11 @@
   <a href="https://www.linkedin.com/in/yi%C4%9Fit-aslanta%C5%9F-249090392/"><img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn" /></a>
   <a href="mailto:yigitaslantas01@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="40" alt="E-posta" /></a>
   <a href="https://github.com/MacTwiezer"><img src="https://skillicons.dev/icons?i=github" width="40" alt="GitHub" /></a>
+  <a href="https://yigitaslantas.com"><img src="./assets/web.svg" width="40" alt="Web sitesi: yigitaslantas.com" /></a>
 </p>
 
 <p align="center">
-  <img src="./assets/hakkimda-hud.svg" alt="Hakkımda: Software Developer · Backend, Web, Automation · Temiz, okunabilir, sürdürülebilir kod · Sürekli öğreniyor" width="100%" />
+  <img src="./assets/hakkimda-hud.svg" alt="Hakkımda: Yazılım Geliştirme Uzmanı · Backend, Web, Automation · Temiz, okunabilir, sürdürülebilir kod · Sürekli öğreniyor" width="100%" />
 </p>
 
 <p align="center">
