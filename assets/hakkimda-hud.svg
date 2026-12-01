@@ -1,0 +1,31 @@
+<svg viewBox="0 0 800 250" width="800" height="250" xmlns="http://www.w3.org/2000/svg" font-family="Consolas, 'Courier New', monospace">
+  <title>Hakkımda: Yiğit Aslantaş, Software Developer</title>
+  <style>
+    .hdscan{animation:hdscan 4s linear infinite}@keyframes hdscan{0%{transform:translateY(0)}100%{transform:translateY(228px)}}
+    .hddot{animation:hddot 1.2s step-end infinite}@keyframes hddot{50%{opacity:0}}
+    .hdring{transform-origin:660px 140px;animation:hdspin 12s linear infinite}
+    .hdring2{transform-origin:660px 140px;animation:hdspin 18s linear infinite reverse}
+    @keyframes hdspin{to{transform:rotate(360deg)}}
+    @media (prefers-reduced-motion:reduce){.hdscan,.hddot,.hdring,.hdring2{animation:none}}
+  </style>
+  <rect width="800" height="250" rx="14" fill="#070F1C"/>
+  <rect x="10" y="10" width="780" height="230" rx="10" fill="none" stroke="#12304F"/>
+  <path d="M10 42V10H42M758 10H790V42M10 208V240H42M790 208V240H758" fill="none" stroke="#22D3EE" stroke-width="3"/>
+  <text x="36" y="46" fill="#22D3EE" font-size="14" letter-spacing="3">// HAKKIMDA.SYS</text>
+  <circle class="hddot" cx="676" cy="41" r="5" fill="#3DDC97"/>
+  <text x="760" y="46" fill="#3DDC97" font-size="13" letter-spacing="2" text-anchor="end">ÇEVRİMİÇİ</text>
+  <g font-size="13" fill="#5A7BA0" letter-spacing="2">
+    <text x="36" y="95">ROL</text><text x="36" y="130">ODAK</text><text x="36" y="165">PRENSİP</text><text x="36" y="200">DURUM</text>
+  </g>
+  <g font-size="17" fill="#E6F4FF">
+    <text x="160" y="95">Software Developer</text>
+    <text x="160" y="130">Backend · Web · Automation</text>
+    <text x="160" y="165">Temiz, okunabilir, sürdürülebilir</text>
+    <text x="160" y="200" fill="#22D3EE">Sürekli öğreniyor_</text>
+  </g>
+  <g class="hdring"><circle cx="660" cy="140" r="64" fill="none" stroke="#22D3EE" stroke-width="2" stroke-dasharray="42 12"/></g>
+  <g class="hdring2"><circle cx="660" cy="140" r="50" fill="none" stroke="#1E90FF" stroke-opacity=".6" stroke-dasharray="4 6"/></g>
+  <circle cx="660" cy="140" r="34" fill="#0B1A2E" stroke="#22D3EE"/>
+  <text x="660" y="148" fill="#E6F4FF" font-size="22" font-weight="700" text-anchor="middle">YA</text>
+  <rect class="hdscan" x="12" y="11" width="776" height="2" fill="#22D3EE" opacity=".35"/>
+</svg>

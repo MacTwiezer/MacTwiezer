@@ -1,0 +1,20 @@
+<svg viewBox="0 0 800 48" width="800" height="48" xmlns="http://www.w3.org/2000/svg" font-family="Consolas, 'Courier New', monospace">
+  <title>// AKTİVİTE.SYS</title>
+  <defs>
+    <linearGradient id="sw-g" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset="1" stop-color="#22D3EE" stop-opacity=".22"/></linearGradient>
+    <clipPath id="sw-c"><rect width="800" height="48" rx="10"/></clipPath>
+  </defs>
+  <style>
+    .sw{animation:sw 5s linear infinite}@keyframes sw{0%{transform:translateX(0)}100%{transform:translateX(900px)}}
+    .dt{animation:dt 1.2s step-end infinite}@keyframes dt{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.sw,.dt{animation:none}.sw{opacity:0}}
+  </style>
+  <g clip-path="url(#sw-c)">
+    <rect width="800" height="48" fill="#070F1C"/>
+    <path d="M2 16V2H16M784 2H798V16M2 32V46H16M798 32V46H784" fill="none" stroke="#22D3EE" stroke-width="3"/>
+    <text x="28" y="30" fill="#22D3EE" font-size="15" letter-spacing="3">// AKTİVİTE.SYS</text>
+    <circle class="dt" cx="712" cy="25" r="4" fill="#3DDC97"/>
+    <text x="772" y="30" fill="#3DDC97" font-size="12" letter-spacing="2" text-anchor="end">CANLI</text>
+    <rect class="sw" x="-90" y="0" width="90" height="48" fill="url(#sw-g)"/>
+  </g>
+</svg>
